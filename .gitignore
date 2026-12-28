@@ -225,3 +225,12 @@ __marimo__/
 # root directories
 tz-ml-qa.md
 
+# Pictures, models and runs: they are downloaded or created by the code, not committed
+/datasets/
+/out/
+runs/
+mlruns/
+mlflow.db
+*.pt
+*.onnx
+*.espdl
