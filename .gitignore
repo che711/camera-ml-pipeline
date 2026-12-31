@@ -231,6 +231,7 @@ tz-ml-qa.md
 runs/
 mlruns/
 mlflow.db
+mlflow-data/
 *.pt
 *.onnx
 *.espdl
